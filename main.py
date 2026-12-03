@@ -1,3 +1,4 @@
+# One-line entry: a seriously upgraded smoky garlic-chilli fried rice recipe.
 # main.py — make.fun entry for "The Seriously Upgraded Fried Rice Recipe"
 # (competition slug: u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e)
 #
